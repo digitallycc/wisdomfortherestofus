@@ -96,22 +96,29 @@ export default function BookPage() {
               Smith College · Harvard Divinity School
             </footer>
           </blockquote>
+        </div>
+      </section>
 
-          <aside
-            aria-labelledby="sacred-web-review-title"
-            className="mt-8 border-t border-border pt-6 md:mt-10 md:pt-8"
-          >
-            <p className="font-sans text-xs text-muted">
-              Independent review · Johan Nilsson · Sacred Web, Volume 55 ·{" "}
-              <time dateTime="2026-12-01">1 December 2026</time>
-            </p>
+      <section
+        aria-labelledby="sacred-web-review-title"
+        className="mx-auto mt-12 max-w-5xl px-6 md:mt-16"
+      >
+        <div className="grid gap-5 rounded-2xl border border-border bg-background px-7 py-7 md:grid-cols-[0.9fr_1.1fr] md:gap-10 md:px-10 md:py-9">
+          <div>
+            <p className="eyebrow">Independent review</p>
             <h2
               id="sacred-web-review-title"
               className="mt-3 font-serif text-2xl font-semibold text-text"
             >
               Reviewed in Sacred Web
             </h2>
-            <p className="mt-3 max-w-3xl font-sans leading-relaxed text-muted">
+            <p className="mt-3 font-sans text-xs leading-relaxed text-muted">
+              Johan Nilsson · Sacred Web, Volume 55<br />
+              <time dateTime="2026-12-01">1 December 2026</time>
+            </p>
+          </div>
+          <div>
+            <p className="font-sans leading-relaxed text-muted">
               Johan Nilsson considers the book’s approach to emptiness, its
               accessibility, and its relationship to Buddhist tradition, offering
               both appreciation and critical reservations.
@@ -125,7 +132,7 @@ export default function BookPage() {
               Read the full review <span aria-hidden="true">↗</span>
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
-          </aside>
+          </div>
         </div>
       </section>
 
