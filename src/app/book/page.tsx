@@ -96,6 +96,36 @@ export default function BookPage() {
               Smith College · Harvard Divinity School
             </footer>
           </blockquote>
+
+          <aside
+            aria-labelledby="sacred-web-review-title"
+            className="mt-8 border-t border-border pt-6 md:mt-10 md:pt-8"
+          >
+            <p className="font-sans text-xs text-muted">
+              Independent review · Johan Nilsson · Sacred Web, Volume 55 ·{" "}
+              <time dateTime="2026-12-01">1 December 2026</time>
+            </p>
+            <h2
+              id="sacred-web-review-title"
+              className="mt-3 font-serif text-2xl font-semibold text-text"
+            >
+              Reviewed in Sacred Web
+            </h2>
+            <p className="mt-3 max-w-3xl font-sans leading-relaxed text-muted">
+              Johan Nilsson considers the book’s approach to emptiness, its
+              accessibility, and its relationship to Buddhist tradition, offering
+              both appreciation and critical reservations.
+            </p>
+            <a
+              href="https://www.sacredweb.com/volume-55/book-review-emptiness-for-the-rest-of-us-seeing-the-folly-of-i-by-muhammad-ibrahim/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-block rounded-sm font-sans text-sm font-semibold text-accent underline underline-offset-4 hover:text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            >
+              Read the full review <span aria-hidden="true">↗</span>
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </aside>
         </div>
       </section>
 
